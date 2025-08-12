@@ -16,4 +16,5 @@ enum Tetromino {
   S,
   Z,
   T,
+  empty,
 }
